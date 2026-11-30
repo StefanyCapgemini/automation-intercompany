@@ -7,7 +7,7 @@ import win32com.client
 from outlook_sync import sincronizar_todas_as_pastas
 
 
-PASTA_DESTINO = Path(r"C:\Users\ykomuta\Documents")
+PASTA_DESTINO = Path(r"\\brtssisp003\bbb0133$\2 - Intercompany")
 PASTA_VERSOES_ANTERIORES = "Versões Anteriores"
 ASSUNTO = re.compile(
 	r"^QUADRO RESUMO\s*[-–]\s*"

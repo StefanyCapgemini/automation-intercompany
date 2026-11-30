@@ -66,7 +66,7 @@ A janela **Automação Intercompany** é dividida em três áreas:
 | **Eliminação Patrimonial** | Outlook (Caixa de Entrada) | `.xls`, `.xlsx`, `.csv`, `.xlsm`, `.zip` | `...\ANO_<yyyy>\<mm>_<yyyy>\APLICATIVO ELIMINAÇÃO\Eliminação Patrimonial\<empresa>` |
 | **Eliminação Resultado** | Outlook (Caixa de Entrada) | `.xls`, `.xlsx`, `.csv`, `.xlsm`, `.zip` | `...\ANO_<yyyy>\<mm>_<yyyy>\APLICATIVO ELIMINAÇÃO\Eliminação Resultado\<empresa>` |
 | **Composição Geral** | Outlook (Caixa de Entrada) | `.xls`, `.xlsx`, `.csv`, `.xlsm`, `.zip` | `...\ANO_<yyyy>\<mm>_<yyyy>\COMPOSIÇÃO DE SALDOS\<codigo>-<empresa>` |
-| **Quadro Resumo** | Outlook (Caixa de Entrada) | `.xlsx`, `.zip` (contendo `.xlsx`) | `<destino>\ANO_<yyyy>\<mm>_<yyyy>\QUADRO RESUMO\<codigo>-<empresa>` |
+| **Quadro Resumo** | Outlook (Caixa de Entrada) | `.xlsx`, `.zip` (contendo `.xlsx`) | `...\ANO_<yyyy>\<mm>_<yyyy>\QUADRO RESUMO\<codigo>-<empresa>` |
 | **Navigator** | Pasta local `Downloads` | `.xls`, `.xlsx`, `.csv`, `.xlsm`, `.zip` | `...\ACCENTURE_NAVIGATOR\<yyyy>\<mm>_<yyyy>` |
 | **Conciliações** | Pasta local `Downloads` | `.xls`, `.xlsx`, `.csv`, `.xlsm`, `.zip` | `...\ANO_<yyyy>\<mm>_<yyyy>\CONCILIAÇÕES INTERCOMPANY\<codigo1>-<empresa1>` |
 | **Atualizar caixa** | Outlook | — | Apenas sincroniza (Enviar/Receber) a Caixa de Entrada |
@@ -96,7 +96,7 @@ A janela **Automação Intercompany** é dividida em três áreas:
 - **O que faz:** sincroniza o Outlook e processa e-mails com assunto `QUADRO RESUMO - mm/yyyy` (com ou sem `_V<n>`), aceitando anexos `.xlsx` diretos ou dentro de `.zip` no padrão `Quadro Resumo - <Empresa> - mm_yyyy.xlsx`.
 - **Empresas mapeadas:** `0185-TBRA`, `0306-TIS`, `0367-TERRA`, `0999-TGLOG`, `1871-POP`, `1872-RECICLA V`, `2008-CLOUD`, `2011-FIBRASIL`, `2207-VSS` e `2234-VSCD`.
 - **Resultado no log:** exibe a quantidade total e a lista de todos os arquivos salvos.
-- **Observação:** na versão atual de homologação, esta rotina salva na pasta configurada em `quadro-resumo-patrimonial.py` (sem criar subpastas de versões).
+- **Destino:** salva diretamente na pasta da empresa em `\\brtssisp003\bbb0133$\2 - Intercompany\ANO_<yyyy>\<mm>_<yyyy>\QUADRO RESUMO\<codigo>-<empresa>` (sem criar subpastas de versões).
 
 #### 5. Navigator
 - **Como executar:**
