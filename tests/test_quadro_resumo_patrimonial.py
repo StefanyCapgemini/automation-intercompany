@@ -31,10 +31,10 @@ class QuadroResumoTests(unittest.TestCase):
 	def tearDown(self):
 		QUADRO_RESUMO.PASTA_DESTINO = self.pasta_destino_original
 
-	def test_destino_e_pasta_local_de_teste(self):
+	def test_destino_e_pasta_do_servidor(self):
 		self.assertEqual(
 			QUADRO_RESUMO.PASTA_DESTINO,
-			Path(r"C:\Users\ykomuta\Documents"),
+			Path(r"\\brtssisp003\bbb0133$\2 - Intercompany"),
 		)
 
 	def test_analisar_assunto_com_versao(self):
